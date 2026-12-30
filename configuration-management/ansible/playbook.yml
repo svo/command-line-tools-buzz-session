@@ -3,6 +3,10 @@
 
   tasks:
 
+  - name: Update package lists
+    apt: update_cache=yes
+    become: yes
+
   - name: Install locate
     apt: pkg=locate
     become: yes

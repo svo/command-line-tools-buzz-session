@@ -1,16 +1,16 @@
 # Command Line Tools Buzz Session
 
-Commands below assuming `debian:stretch`.
+Commands below assuming `debian:bookworm`.
 
 This repository includes a `Vagrant` profile that runs the included `Ansible` to setup a `Virtual Machine` with the tools discussed.
 
 The following setup has been tested for the `Vagrant` host.
 
 ```
-mocOS 10.13.6
-Vagrant 2.1.2
-VirtualBox 5.2.14 r123301
-ansible 2.4.3.0
+macOS 27.3
+Vagrant 2.4.9
+VirtualBox 7.2.24 r175303
+ansible-core 2.22.1
 ```
 
 To start using the commands run the following:
@@ -147,7 +147,7 @@ w
 Send messages to another logged in user.
 
 ```
-write <username> <tty>
+sudo write <username> <tty>
 ```
 
 ## watch
@@ -213,6 +213,8 @@ time <command>
 ## wondershaper
 
 Network adapter shaping tool.
+
+It needs the `CBQ` scheduler, which `debian:bookworm` no longer has, so it does not limit anything in this setup.
 
 ```
 sudo wondershaper <adapter> <download> <upload>
