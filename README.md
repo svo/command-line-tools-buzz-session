@@ -237,11 +237,11 @@ sudo apt-get install wondershaper
 JSON processor.
 
 ```
-jq
+<json> | jq '<filter>'
 ```
 
 Install with:
 
 ```
-<json> | jq '<filter>'
+sudo apt-get install jq
 ```
